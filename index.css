@@ -1,0 +1,82 @@
+html, body{
+    margin:0;
+    height:100%;
+
+}
+header{
+    height: 50px;
+    background: linear-gradient(blueviolet,pink);
+    color:white;
+   /* line-height: 50px;*/
+}
+footer{
+    height: 30px;
+    
+    background: linear-gradient(blueviolet,pink);
+    color: white;
+    line-height: 30px;
+    font-size: 8pt;
+    text-align: center;
+}
+section{
+    height: calc(100vh - 80px);
+
+}
+header nav{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+header nav  .logo{
+    font-size: 14pt;
+    font-weight: bold;
+    /* padding-left:15px; */
+    margin-left: 15px;
+
+}
+header nav ul{
+    display:flex;
+    list-style: none;
+}
+header nav ul li{
+    margin:0 15px;
+}
+header nav  .menu{
+    display:none;
+}
+/*Responsiveness*/
+@media(max-width: 768px){
+    header{
+        line-height: 50px;
+    }
+   /* html, body{
+        background: red;
+    }*/
+    header nav ul{
+        display:none;
+        position:absolute; /*absolut means it can be placed anywhere in the design*/
+        top:50px;
+        left:0;
+        background:white;
+        width:100%; /*occupies complete space of the window*/
+        padding: 0;
+
+
+    }
+    header nav  .menu{
+        display:block; 
+        /* u can also use flex instead of block*/
+        font-size: 18pt;
+        margin-right: 15px;
+    }
+    header nav ul.active{
+        display:block;
+    }
+    header nav ul li{
+        background:-o-linear-gradient(90 deg, pink,blueviolet) ;
+        margin: 2px 0 0 0;
+        padding: 0;
+    }
+    
+}

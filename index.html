@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Responsive Page</title>
+    <link rel="icon" type="images/x-icon" href="images/img.png" />
+    <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo"> Responsive Website </div>
+            
+            <ul id="navlist">
+                <li>Home</li>
+                <li>About</li>
+                <li>Services</li>
+                <li>Contact</li>
+            </ul>
+            <div class="menu" onclick="menuClick()">&#9776;</div>
+           
+        </nav>
+    </header>
+    <section>Section</section>
+    <footer>Copyright @ 2025.All rights reserved. Designed by </footer>
+    
+    
+</body>
+<script>
+    function menuClick(){
+       /* alert("Testing.....");*/
+       document.getElementById("navlist").classList.toggle("active");
+    }
+</script>
+</html>
